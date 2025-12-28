@@ -1,0 +1,17 @@
+[gd_scene load_steps=3 format=3 uid="uid://orlgys2bnvqe"]
+
+[ext_resource type="Texture2D" uid="uid://d3gptp0g31dxv" path="res://assets/mcl_450_SV/pixil-frame-0.png" id="1_vnrdo"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_cmc10"]
+height = 92.0
+
+[node name="wroom" type="CharacterBody2D"]
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("1_vnrdo")
+flip_h = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(-13, 0)
+rotation = -4.712389
+shape = SubResource("CapsuleShape2D_cmc10")
