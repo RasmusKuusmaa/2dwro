@@ -1,11 +1,14 @@
-[gd_scene load_steps=3 format=3 uid="uid://orlgys2bnvqe"]
+[gd_scene load_steps=4 format=3 uid="uid://orlgys2bnvqe"]
 
+[ext_resource type="Script" uid="uid://bthaqqgt3td3t" path="res://scripts/wroom.gd" id="1_cmc10"]
 [ext_resource type="Texture2D" uid="uid://d3gptp0g31dxv" path="res://assets/mcl_450_SV/pixil-frame-0.png" id="1_vnrdo"]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_cmc10"]
 height = 92.0
 
 [node name="wroom" type="CharacterBody2D"]
+position = Vector2(509, 254)
+script = ExtResource("1_cmc10")
 
 [node name="Sprite2D" type="Sprite2D" parent="."]
 texture = ExtResource("1_vnrdo")
